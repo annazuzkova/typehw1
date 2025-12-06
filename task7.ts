@@ -1,0 +1,1 @@
+let unionVar: string | number;
